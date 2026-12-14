@@ -4,7 +4,7 @@ using namespace std;
 int main()
 {
     
-    cout << "===== Zavdannya 1: Begin27 =====" << endl;
+    
 
     double V1, V2, S, T, D;
 
@@ -23,7 +23,7 @@ int main()
 
 
     
-    cout << "\n===== Zavdannya 2: Begin14 =====" << endl;
+    
 
     double A, B, C, temp;
 
@@ -46,7 +46,7 @@ int main()
 
 
     
-    cout << "\n===== Zavdannya 3: Begin3 =====" << endl;
+    
 
     double a, b, area, perimeter;
 
