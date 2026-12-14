@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-    // Zavdannya 1 - Begin27: vidstan mizh avtomobilyamy
+    
     cout << "===== Zavdannya 1: Begin27 =====" << endl;
 
     double V1, V2, S, T, D;
@@ -17,12 +17,12 @@ int main()
     cout << "Enter time T (h): ";
     cin >> T;
 
-    // Cars move in opposite directions, so their speeds are added.
+    
     D = S + (V1 + V2) * T;
     cout << "Distance between cars D = " << D << " km" << endl;
 
 
-    // Zavdannya 2 - Begin14: cyclic permutation A, B, C
+    
     cout << "\n===== Zavdannya 2: Begin14 =====" << endl;
 
     double A, B, C, temp;
@@ -34,7 +34,7 @@ int main()
     cout << "Enter C: ";
     cin >> C;
 
-    // Save the original A, then move C to A, A to B, and B to C.
+    
     temp = A;
     A = C;
     C = B;
@@ -45,7 +45,7 @@ int main()
     cout << "New C = " << C << endl;
 
 
-    // Zavdannya 3 - Begin3: area and perimeter of a rectangle
+    
     cout << "\n===== Zavdannya 3: Begin3 =====" << endl;
 
     double a, b, area, perimeter;
@@ -55,7 +55,7 @@ int main()
     cout << "Enter side b: ";
     cin >> b;
 
-    // Calculate the area and perimeter.
+    
     area = a * b;
     perimeter = 2 * (a + b);
 
